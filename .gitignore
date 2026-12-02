@@ -1,0 +1,11 @@
+# Исходная выгрузка кейса
+data_raw/
+Uid_data.csv
+Uid_payment.csv
+Fid_Uid_link.csv
+Uid_product.csv
+data.zip
+data (*).zip
+
+__pycache__/
+*.py[cod]

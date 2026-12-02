@@ -1,0 +1,14 @@
+{'target': 'кредит', 'variant': 'профиль', 'pr_auc': 0.286}
+{'target': 'кредит', 'variant': 'весь граф', 'pr_auc': 0.3701}
+{'target': 'кредит', 'variant': 'граф без self_amt', 'pr_auc': 0.3636}
+{'target': 'кредит', 'variant': 'граф без self_amt и объёмов', 'pr_auc': 0.3518}
+{'target': 'депозит', 'variant': 'профиль', 'pr_auc': 0.1635}
+{'target': 'депозит', 'variant': 'весь граф', 'pr_auc': 0.2514}
+{'target': 'депозит', 'variant': 'граф без self_amt', 'pr_auc': 0.2428}
+{'target': 'депозит', 'variant': 'граф без self_amt и объёмов', 'pr_auc': 0.2323}
+target                       депозит  кредит
+variant                                     
+весь граф                     0.2514  0.3701
+граф без self_amt             0.2428  0.3636
+граф без self_amt и объёмов   0.2323  0.3518
+профиль                       0.1635  0.2860

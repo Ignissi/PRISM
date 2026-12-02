@@ -1,0 +1,3 @@
+sql {'seconds': 30, 'companies': 224271, 'max_abs_diff': {'out_amt': 0.0, 'out_cnt': 0.0, 'out_deg': 0.0, 'out_hhi': 0.0, 'out_top1': 0.0, 'out_intra_sh': 0.0, 'in_amt': 0.0, 'in_cnt': 0.0, 'in_deg': 0.0, 'in_hhi': 0.0, 'in_top1': 0.0, 'in_intra_sh': 0.0}, 'nan_mismatch': 0, 'all_match': True}
+spark {'seconds': 98, 'companies': 224271, 'max_abs_diff': {'out_amt': 0.0, 'out_cnt': 0.0, 'out_deg': 0.0, 'out_hhi': 0.0, 'out_top1': 0.0, 'out_intra_sh': 0.0, 'in_amt': 0.0, 'in_cnt': 0.0, 'in_deg': 0.0, 'in_hhi': 0.0, 'in_top1': 0.0, 'in_intra_sh': 0.0}, 'nan_mismatch': 0, 'all_match': True}
+готово (лог Spark очищен от служебных строк; полный результат — sql_spark_check.json)

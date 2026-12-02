@@ -1,0 +1,6 @@
+{'seed': 0, 'variant': 'профиль', 'pr_all': 0.28595583922142487, 'pr_clients': 0.2947414384019498, 'prev_clients': 0.1123308311136223, 'n_clients': 37167}
+{'seed': 0, 'variant': 'профиль + граф', 'pr_all': 0.37013921335632516, 'pr_clients': 0.3808683692321084, 'prev_clients': 0.1123308311136223, 'n_clients': 37167}
+                pr_all  pr_clients  prev_clients
+variant                                         
+профиль          0.286       0.295         0.112
+профиль + граф   0.370       0.381         0.112
